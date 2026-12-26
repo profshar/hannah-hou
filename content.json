@@ -1,0 +1,54 @@
+{
+  "videos": [
+    {
+      "title": "Why I started asking",
+      "kind": "Introduction",
+      "description": "Forty-four seconds on the question behind the research, and why the answers surprised me.",
+      "link": "",
+      "file": "media/intro.mp4",
+      "image": "media/intro.jpg"
+    }
+  ],
+  "writing": [
+    {
+      "title": "John Locke Essay Competition",
+      "note": "Shortlisted",
+      "description": "",
+      "link": ""
+    },
+    {
+      "title": "Scholastic Writing Awards",
+      "note": "Silver Key",
+      "description": "",
+      "link": ""
+    }
+  ],
+  "activities": [
+    {
+      "title": "Photo show on Indigenous culture",
+      "role": "Exhibition at Concord Academy",
+      "description": "A photography show at my school to raise awareness of Indigenous culture.",
+      "image": ""
+    },
+    {
+      "title": "Writing club",
+      "role": "Co-head",
+      "description": "",
+      "image": ""
+    },
+    {
+      "title": "Squash",
+      "role": "Team member, and co-head of the student-led squash club",
+      "description": "",
+      "image": ""
+    },
+    {
+      "title": "Investment club",
+      "role": "Member",
+      "description": "",
+      "image": ""
+    }
+  ],
+  "likes": [],
+  "links": []
+}
