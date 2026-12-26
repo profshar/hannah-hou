@@ -1,0 +1,55 @@
+media:
+  input: photos
+  output: photos
+content:
+  - name: site
+    label: My site
+    type: file
+    path: content.json
+    format: json
+    fields:
+      - name: videos
+        label: Videos and interviews
+        type: object
+        list: true
+        fields:
+          - { name: title, label: Title, type: string, required: true }
+          - { name: kind, label: "Type (Interview, Introduction, Talk)", type: string }
+          - { name: description, label: Short description, type: text }
+          - { name: link, label: YouTube link, type: string }
+          - { name: file, label: "Video file path (leave empty for YouTube)", type: string }
+          - { name: image, label: Cover image, type: image }
+      - name: writing
+        label: Writing and awards
+        type: object
+        list: true
+        fields:
+          - { name: title, label: Title, type: string, required: true }
+          - { name: note, label: "Award or where it was published", type: string }
+          - { name: description, label: What it is about, type: text }
+          - { name: link, label: Link to read it, type: string }
+      - name: activities
+        label: Outside the research
+        type: object
+        list: true
+        fields:
+          - { name: title, label: Title, type: string, required: true }
+          - { name: role, label: My role, type: string }
+          - { name: description, label: Description, type: text }
+          - { name: image, label: Photo, type: image }
+      - name: likes
+        label: Things I like
+        type: object
+        list: true
+        fields:
+          - { name: title, label: What it is, type: string, required: true }
+          - { name: description, label: Why I like it, type: text }
+          - { name: link, label: Link, type: string }
+          - { name: image, label: Photo, type: image }
+      - name: links
+        label: Links in the footer
+        type: object
+        list: true
+        fields:
+          - { name: title, label: Name, type: string, required: true }
+          - { name: link, label: Address, type: string, required: true }
