@@ -4,51 +4,42 @@
       "title": "Why I started asking",
       "kind": "Introduction",
       "description": "Forty-four seconds on the question behind the research, and why the answers surprised me.",
-      "link": "",
       "file": "media/intro.mp4",
-      "image": "media/intro.jpg"
+      "image": "photos/intro.jpg"
     }
   ],
   "writing": [
     {
       "title": "John Locke Essay Competition",
-      "note": "Shortlisted",
-      "description": "",
-      "link": ""
+      "note": "Shortlisted"
     },
     {
       "title": "Scholastic Writing Awards",
-      "note": "Silver Key",
-      "description": "",
-      "link": ""
+      "note": "Silver Key"
     }
   ],
   "activities": [
     {
       "title": "Photo show on Indigenous culture",
       "role": "Exhibition at Concord Academy",
-      "description": "A photography show at my school to raise awareness of Indigenous culture.",
-      "image": ""
+      "description": "A photography show at my school to raise awareness of Indigenous culture."
     },
     {
       "title": "Writing club",
-      "role": "Co-head",
-      "description": "",
-      "image": ""
+      "role": "Co-head"
     },
     {
       "title": "Squash",
-      "role": "Team member, and co-head of the student-led squash club",
-      "description": "",
-      "image": ""
+      "role": "Team member, and co-head of the student-led squash club"
     },
     {
       "title": "Investment club",
-      "role": "Member",
-      "description": "",
-      "image": ""
+      "role": "Member"
     }
   ],
-  "likes": [],
-  "links": []
+  "likes": [
+    {
+      "title": "TEST"
+    }
+  ]
 }
